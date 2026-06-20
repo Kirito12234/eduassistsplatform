@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Science course">
+  <defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0f766e"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs>
+  <rect width="640" height="360" fill="url(#g)"/>
+  <circle cx="160" cy="160" r="64" fill="#fff" opacity=".18"/>
+  <circle cx="430" cy="210" r="104" fill="#fff" opacity=".13"/>
+  <path d="M330 90c80 40 120 105 90 146-31 42-122 43-202 4-80-40-120-105-90-146 31-42 122-43 202-4z" fill="none" stroke="#fff" stroke-width="10" opacity=".65"/>
+  <g fill="#fff" font-family="Arial, sans-serif" font-weight="700">
+    <text x="54" y="120" font-size="58">Science</text>
+    <text x="54" y="188" font-size="36" opacity=".9">Concepts • Labs • Exams</text>
+  </g>
+</svg>

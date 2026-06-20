@@ -1,0 +1,121 @@
+{
+  "overview": [
+    {
+      "id": "students",
+      "label": "Active students",
+      "value": "48",
+      "change": "+6 learners added to the weekly roster"
+    },
+    {
+      "id": "sessions",
+      "label": "Sessions this week",
+      "value": "63",
+      "change": "92% attendance maintained across all tutors"
+    },
+    {
+      "id": "guardians",
+      "label": "Parent updates sent",
+      "value": "27",
+      "change": "Average response turnaround under 2 hours"
+    },
+    {
+      "id": "outcomes",
+      "label": "Target outcomes met",
+      "value": "81%",
+      "change": "Steady gains in math and science tracks"
+    }
+  ],
+  "engagementTrend": [
+    { "day": "Mon", "sessions": 8, "studyHours": 12 },
+    { "day": "Tue", "sessions": 9, "studyHours": 14 },
+    { "day": "Wed", "sessions": 11, "studyHours": 16 },
+    { "day": "Thu", "sessions": 10, "studyHours": 15 },
+    { "day": "Fri", "sessions": 9, "studyHours": 13 },
+    { "day": "Sat", "sessions": 12, "studyHours": 18 },
+    { "day": "Sun", "sessions": 4, "studyHours": 6 }
+  ],
+  "upcomingSessions": [
+    {
+      "id": "session-1",
+      "student": "Aarav Sharma",
+      "subject": "Mathematics",
+      "time": "04:30 PM",
+      "mode": "Online",
+      "status": "Confirmed",
+      "tutor": "Riya Singh",
+      "goal": "Quadratic equations practice and timed problem solving",
+      "duration": "60 min"
+    },
+    {
+      "id": "session-2",
+      "student": "Mia Johnson",
+      "subject": "Physics",
+      "time": "05:45 PM",
+      "mode": "In person",
+      "status": "Confirmed",
+      "tutor": "Daniel Moore",
+      "goal": "Forces, free-body diagrams, and exam checkpoint review",
+      "duration": "75 min"
+    },
+    {
+      "id": "session-3",
+      "student": "Ethan Patel",
+      "subject": "English",
+      "time": "07:00 PM",
+      "mode": "Online",
+      "status": "Rescheduled",
+      "tutor": "Aisha Khan",
+      "goal": "Essay structure and evidence-based writing feedback",
+      "duration": "50 min"
+    }
+  ],
+  "tutors": [
+    {
+      "name": "Riya Singh",
+      "specialty": "STEM mentor",
+      "rating": "4.9/5",
+      "availability": "3 open slots",
+      "students": 12,
+      "focus": "Strong retention in algebra coaching and board exam prep."
+    },
+    {
+      "name": "Daniel Moore",
+      "specialty": "Science coach",
+      "rating": "4.8/5",
+      "availability": "2 open slots",
+      "students": 9,
+      "focus": "Hands-on physics explanations with reliable guardian feedback."
+    },
+    {
+      "name": "Aisha Khan",
+      "specialty": "Language specialist",
+      "rating": "4.9/5",
+      "availability": "4 open slots",
+      "students": 11,
+      "focus": "Clear essay frameworks and measurable weekly writing gains."
+    }
+  ],
+  "studentMilestones": [
+    {
+      "name": "Aarav Sharma",
+      "grade": "Grade 10",
+      "subject": "Mathematics",
+      "progress": 82,
+      "note": "Confidence improved in factoring, graphing, and error-checking under timed conditions."
+    },
+    {
+      "name": "Mia Johnson",
+      "grade": "Grade 9",
+      "subject": "Physics",
+      "progress": 76,
+      "note": "Now explains force diagrams verbally before solving, which is reducing careless mistakes."
+    },
+    {
+      "name": "Ethan Patel",
+      "grade": "Grade 8",
+      "subject": "English",
+      "progress": 88,
+      "note": "Writing structure is stable; the next focus is stronger evidence selection and transitions."
+    }
+  ]
+}

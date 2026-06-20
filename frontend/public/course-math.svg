@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Math course">
+  <defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#2563eb"/><stop offset="1" stop-color="#22c55e"/></linearGradient></defs>
+  <rect width="640" height="360" fill="url(#g)"/>
+  <circle cx="520" cy="80" r="96" fill="#fff" opacity=".16"/>
+  <circle cx="90" cy="300" r="130" fill="#0f172a" opacity=".18"/>
+  <g fill="#fff" font-family="Arial, sans-serif" font-weight="700">
+    <text x="54" y="122" font-size="58">Math</text>
+    <text x="54" y="188" font-size="38" opacity=".9">Algebra • Logic • Practice</text>
+    <text x="420" y="260" font-size="76" opacity=".85">∑ π</text>
+  </g>
+</svg>
